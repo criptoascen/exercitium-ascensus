@@ -5,6 +5,9 @@ App de treino em português, com visual romano. Roda no navegador do celular e p
 - Fichas de treino com nome, cada uma com seus treinos (A, B, C, D) em versão academia e casa
 - Um exercício por vez, com desenho, instruções, carga, repetições e descanso
 - Carga máxima por exercício, calendário, evolução e medidas
+- Sugestão de carga, calculadora de anilhas, meta por exercício, drop-set e falha, anotações e semana leve
+- Treino curto de 30 minutos, descanso ajustável e tela acesa durante o treino
+- Mapa do corpo da semana, medalhas, resumo do mês e cartão para compartilhar
 
 ## Onde ficam os dados
 
