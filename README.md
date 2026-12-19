@@ -9,6 +9,8 @@ App de treino em português, com visual romano. Roda no navegador do celular e p
 - Treino curto de 30 minutos, descanso ajustável e tela acesa durante o treino
 - Mapa do corpo da semana, medalhas, resumo do mês e cartão para compartilhar
 
+Guia ilustrado: [Exercitium Ascensus - Guia de uso.pdf](Exercitium%20Ascensus%20-%20Guia%20de%20uso.pdf)
+
 ## Onde ficam os dados
 
 Os treinos de cada pessoa ficam só no navegador dela. Nada é enviado para um servidor. Em **Fichas**, no fim da página, dá para baixar e restaurar uma cópia.
